@@ -9,60 +9,60 @@ OUTPUT = BASE / "Merged"
 # Hver gruppe: output-navn -> noter (først) og opgaver (bagefter)
 GROUPS = {
     "Colsp og ker": {
-        "noter": ["Colsp og ker_A4.pdf"],
-        "opgaver": [],
+        "noter": ["Dagsnoter _A4.pdf"],
+        "opgaver": ['Opgaver_A4.pdf'],
     },
-    "Komplekse tal": {
-        "noter": [
-            "Komplekse tal_A4.pdf",
-            "Dagsnoter komplekse tal og polynomier_A4.pdf",
-        ],
-        "opgaver": [
-            "Komplekse tal opgaver lille dag_A4.pdf",
-            "Opgaver komplekse tal og polynomier lille dag_A4.pdf",
-            "Opgaver komplekse tal og polynomier store dag_A4.pdf",
-            "Opgaver komplekse tl - opgaver_A4.pdf",
-        ],
-    },
-    "Divisionsalgoritme og induktion": {
-        "noter": ["Divisionsalgoritme og induktion_A4.pdf"],
-        "opgaver": ["Divisionslgoritne og induktion - opgaver_A4.pdf"],
-    },
-    "Egenværdi og diagonalisering": {
-        "noter": ["Egenværdi og diagonalisering_A4.pdf"],
-        "opgaver": ["Egenværdi og diagonalisering - opgaver_A4.pdf"],
-    },
-    "Lineære afbildninger": {
-        "noter": ["Lineære afbildninger_A4.pdf"],
-        "opgaver": ["Lineære afbildninger opgaver_A4.pdf"],
-    },
-    "Matrixalgebra og vektorer": {
-        "noter": ["Matrixalgebra og vektore_A4.pdf"],
-        "opgaver": ["Matrixalgebra og vektore opgver_A4.pdf"],
-    },
-    "Mere om vektorer og matricer": {
-        "noter": ["Mere om vektore og matricer_A4.pdf"],
-        "opgaver": ["Mere om vekore og matricer opgaver_A4.pdf"],
-    },
-    "Mængder og funktioner": {
-        "noter": ["Mængder og funktioner_A4.pdf"],
-        "opgaver": [
-            "Opgaver lille dag mængder og funktioner_A4.pdf",
-            "Opgaver store dag mængder og funktioner_A4.pdf",
-        ],
-    },
-    "Systemer af lineære ligninger": {
-        "noter": ["Systemer af lineære ligninger_A4.pdf"],
-        "opgaver": ["Systemer af lineære ligninger opgaver_A4.pdf"],
-    },
-    "Udsagnslogik": {
-        "noter": ["Udsagnslogik_A4.pdf"],
-        "opgaver": ["Udsagnslogik opgaver_A4.pdf"],
-    },
-    "Vektorrum": {
-        "noter": ["Vektorrum_A4.pdf"],
-        "opgaver": ["Vektorrum opgaver_A4.pdf"],
-    },
+    # "Komplekse tal": {
+    #     "noter": [
+    #         "Komplekse tal_A4.pdf",
+    #         "Dagsnoter komplekse tal og polynomier_A4.pdf",
+    #     ],
+    #     "opgaver": [
+    #         "Komplekse tal opgaver lille dag_A4.pdf",
+    #         "Opgaver komplekse tal og polynomier lille dag_A4.pdf",
+    #         "Opgaver komplekse tal og polynomier store dag_A4.pdf",
+    #         "Opgaver komplekse tl - opgaver_A4.pdf",
+    #     ],
+    # },
+    # "Divisionsalgoritme og induktion": {
+    #     "noter": ["Divisionsalgoritme og induktion_A4.pdf"],
+    #     "opgaver": ["Divisionslgoritne og induktion - opgaver_A4.pdf"],
+    # },
+    # "Egenværdi og diagonalisering": {
+    #     "noter": ["Egenværdi og diagonalisering_A4.pdf"],
+    #     "opgaver": ["Egenværdi og diagonalisering - opgaver_A4.pdf"],
+    # },
+    # "Lineære afbildninger": {
+    #     "noter": ["Lineære afbildninger_A4.pdf"],
+    #     "opgaver": ["Lineære afbildninger opgaver_A4.pdf"],
+    # },
+    # "Matrixalgebra og vektorer": {
+    #     "noter": ["Matrixalgebra og vektore_A4.pdf"],
+    #     "opgaver": ["Matrixalgebra og vektore opgver_A4.pdf"],
+    # },
+    # "Mere om vektorer og matricer": {
+    #     "noter": ["Mere om vektore og matricer_A4.pdf"],
+    #     "opgaver": ["Mere om vekore og matricer opgaver_A4.pdf"],
+    # },
+    # "Mængder og funktioner": {
+    #     "noter": ["Mængder og funktioner_A4.pdf"],
+    #     "opgaver": [
+    #         "Opgaver lille dag mængder og funktioner_A4.pdf",
+    #         "Opgaver store dag mængder og funktioner_A4.pdf",
+    #     ],
+    # },
+    # "Systemer af lineære ligninger": {
+    #     "noter": ["Systemer af lineære ligninger_A4.pdf"],
+    #     "opgaver": ["Systemer af lineære ligninger opgaver_A4.pdf"],
+    # },
+    # "Udsagnslogik": {
+    #     "noter": ["Udsagnslogik_A4.pdf"],
+    #     "opgaver": ["Udsagnslogik opgaver_A4.pdf"],
+    # },
+    # "Vektorrum": {
+    #     "noter": ["Vektorrum_A4.pdf"],
+    #     "opgaver": ["Vektorrum opgaver_A4.pdf"],
+    # },
 }
 
 
