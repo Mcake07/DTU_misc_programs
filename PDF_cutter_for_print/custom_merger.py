@@ -8,7 +8,7 @@ OUTPUT = BASE / "Merged"
 
 # Hver gruppe: output-navn -> noter (først) og opgaver (bagefter)
 GROUPS = {
-    "Colsp og ker": {
+    "Differentialligninger": {
         "noter": ["Dagsnoter _A4.pdf"],
         "opgaver": ['Opgaver_A4.pdf'],
     },
